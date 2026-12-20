@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.DS_Store
+.env
+.env.*
+outputs/
+*.log
+
+# Data and results are not distributed with this repository
+*.npz
+*.npy
+*.mat
+*.tif
+*.tiff
+*.mp4
+*.avi
+examples/data/
+results/

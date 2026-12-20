@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "thru-phase"
+version = "0.1.0"
+description = "THRU phase unwrapping: CPU/GPU TIE, measurement projection, routing and offline SNAPHU"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26,<2.6", "scipy>=1.11,<2"]
+
+[project.optional-dependencies]
+offline = ["snaphu==0.4.1"]
+gpu = ["cupy-cuda12x==14.2.0"]
+examples = ["matplotlib>=3.8,<4"]
+gui = ["PySide6>=6.6", "pyqtgraph>=0.13", "opencv-python-headless>=4.8", "Pillow>=10"]
+
+[project.scripts]
+thru-gui = "thru_gui.app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
